@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Interactive Landing — Build Your Future</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+  <canvas id="bg-canvas" class="bg-canvas"></canvas>
+
+  
+  <nav class="nav">
+    <div class="logo">Brand<span>X</span></div>
+    <ul class="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#cta">Join</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <h1 class="hero-title">Fight with style, win with confidence.</h1>
+      <p class="hero-sub">Discover boxing clothes that will give you power, raw power, and prestige above and beyond.</p>
+      
+      <div class="hero-ctas">
+        <a class="btn primary" href="#cta">Get Started</a>
+        <a class="btn ghost" href="#features">Learn More</a>
+      </div>
+    </div>
+    <div class="hero-phone" aria-hidden="true">
+      <img src="9dc20aac5fb7fd6bed53882842409672.jpg" alt="product preview"/>
+    </div>
+  </header>
+
+  <section id="features" class="section features">
+    <h2 class="section-title">Powerful Features</h2>
+    <div class="grid">
+      <article class="card reveal">
+        <h3>Fast Delivery</h3>
+        <p>Get your gear delivered to your door quickly, so you can start training without delay.</p>
+      </article>
+      <article class="card reveal">
+        <h3>Guaranteed Quality</h3>
+        <p>Authentic, durable apparel designed to withstand the toughest workouts.</p>
+      </article>
+      <article class="card reveal">
+        <h3>Sizes for Everyone</h3>
+        <p>From beginners to champions — find the perfect fit for your journey</p>
+      </article>
+    </div>
+  </section>
+
+  
+  <section id="about" class="section about">
+    <div class="about-left reveal">
+      <h2>About BrandX</h2>
+      <p>We believe sportswear should be comfortable, durable, and reflect your style. Our mission is to provide you with the best shopping experience with top quality and performance.</p>
+      <ul class="about-list">
+        <li>Original and comfortable fabrics</li>
+        <li>Guaranteed long-lasting quality</li>
+        <li>A community of athletes and boxing enthusiasts</li>
+      </ul>
+    </div>
+    <div class="about-right reveal">
+      <img src="73ebc39600531264835b009a5ed0d15e.jpg" alt="team" />
+    </div>
+  </section>
+
+ 
+  <section id="cta" class="section cta">
+    <div class="cta-inner reveal">
+      <h2>Start your free trial</h2>
+      <p>Sign up and get a 14-day free trial — no credit card required.</p>
+      <form class="signup-form" id="signupForm">
+        <div class="inputs">
+          <input type="text" name="name" placeholder="Your name" required />
+          <input type="email" name="email" placeholder="Email address" required />
+        </div>
+        <button class="btn primary" type="submit">Create Account</button>
+      </form>
+    </div>
+  </section>
+
+  
+  <footer class="footer">
+    <div>© <span id="year"></span> BrandX • All rights reserved</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
